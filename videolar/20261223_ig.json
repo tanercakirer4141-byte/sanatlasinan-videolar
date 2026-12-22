@@ -1,0 +1,18 @@
+{
+  "tarih": "2026-12-23",
+  "platform": "instagram",
+  "konu": "Okulda öğretilmeyen: & işareti aslında Latince 'et' (ve) kelimesinin E ve T harflerinin birleşmesi; 'ampersand' adı 'and per se and' sözünden geliyor",
+  "neden_secildi": "Kullanıcının istediği Çarşamba 'okulda öğretilmeyen' Instagram videosu; konu rakip analizinde (22 Aralık) 3 numaralı öneri. İlham: 'Okullarda öğretmedikleri şeyler' (~1,9 milyon) ve bizim yüzde işareti videomuz (Instagram 201.676). Gündelik bir işaretin bilinmeyen kökeni, kalıp aynı.",
+  "ilham_kaynaklari": [
+    "'Okullarda öğretmedikleri şeyler', ~1,9 milyon izlenme (22.12.2026): https://www.youtube.com/shorts/dDMP7-laWbs",
+    "@sanatlasinan yüzde işareti videosu, Instagram 201.676 izlenme",
+    "https://www.merriam-webster.com/grammar/the-history-of-ampersand",
+    "https://www.mentalfloss.com/language/where-did-ampersand-symbol-come",
+    "https://www.etymonline.com/word/%26"
+  ],
+  "instagram_metni": "Bu işareti her gün görüyorsun. Ama aslında yan yana yazılmış iki harf. Hangileri? 👀\n\nE ve T. Latince \"et\", yani \"ve\". Romalılar hızlı yazarken bu iki harfi birleştirdi; bilinen en eski örneklerinden biri Pompei duvarlarındaki yazılarda. Adı da ilginç: İngiliz çocuklar alfabeyi sayarken sona bu işareti ekleyip \"and per se and\" derdi. Zamanla bu söz \"ampersand\" oldu.\n\nİçindeki E'yi ve T'yi görebiliyor musun? 👇\n\nKaynak: Merriam-Webster, Mental Floss, Etymonline. Pompei duvarı ve tahta sahneleri temsilîdir.\n\n#okuldaöğretilmeyen #tipografi #harf #bilgi #kültür #sanat #sanatlasinan",
+  "video_url": "https://raw.githubusercontent.com/tanercakirer4141-byte/sanatlasinan-videolar/main/videolar/20261223_ig_ampersand.mp4",
+  "kapak_url": "https://raw.githubusercontent.com/tanercakirer4141-byte/sanatlasinan-videolar/main/videolar/20261223_ig_kapak.jpg",
+  "ses": "Gemini TTS gemini-2.5-flash-preview-tts, Puck (erkek), enerjik-samimi anlatım; metin whisper-small ile kontrol edildi; kapanış cümlesi ayrı üretilip eklendi",
+  "sure_sn": 37.5
+}
