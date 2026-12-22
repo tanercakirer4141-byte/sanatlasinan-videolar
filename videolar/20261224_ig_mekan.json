@@ -1,6 +1,25 @@
 {
   "tarih": "2026-12-24",
   "platform": "instagram",
+  "instagram_da": true,
   "tur": "Kocaeli'nin Sanat Mekânlarını Tanıyalım #1",
-  "hata": "Video yapılmadı. Tanıtım sırası, mekânların Instagram takipçi sayısına göre belirlenecekti. Ancak bu oturumun izin kontrolü Instagram profil sayfalarına erişimi engelledi. Web aramasında da takipçi sayıları çıkmadı. Bu yüzden sıralı liste (kocaeli_mekanlar.md) ve 1. mekân belirlenemedi. Kullanıcı Instagram erişimine izin verirse veya mekânların takipçi sayılarını iletirse liste ve video hazırlanabilir."
+  "konu": "Kocaeli Şehir Tiyatroları: 1997'de İzmit Şehir Tiyatroları adıyla kuruldu, 11 Kasım 1997'de SEKA Salonu'nda yaklaşık 6 saat süren Hamlet ile perde açtı. Ana sahnesi İzmit Süleyman Demirel Kültür Merkezi; ilçe sahnelerinde de oynuyor. 27 yılda 156 oyun, 1.659.034 seyirci.",
+  "mekan": "Kocaeli Şehir Tiyatroları",
+  "mekan_instagram": "@kocaelisehirtiyatrosu",
+  "mekan_takipci": "38 bin (Instagram herkese açık profil, 22.12.2026)",
+  "neden_secildi": "kocaeli_mekanlar.md listesinde takipçi sayısına göre en üstteki mekân. @kocaelikultursanat (54 bin) daha yüksek ama belediyenin etkinlik rehberi hesabı, tek bir mekân değil. Belediye hesapları da (@kocaelibld 358 bin, @kartepebelediyesi 40 bin) mekân sayılmadı.",
+  "kaynaklar": [
+    "https://tiyatro.kocaeli.bel.tr/tr/tiyatro/news/duyurular/1/sehrin-tiyatrosu-26-yasinda/44716",
+    "https://www.kocaeli.bel.tr/haber/156-oyun-1-milyon-659-bin-seyirci-46782.html",
+    "https://tiyatro.kocaeli.bel.tr/tr/tiyatro/oyunlar/1997-1998-sezonu/1/hamlet/125",
+    "https://tr.wikipedia.org/wiki/Kocaeli_%C5%9Eehir_Tiyatrolar%C4%B1"
+  ],
+  "dogrulama_notu": "Resmî sayfalar bu oturumdan doğrudan açılamadı. Bilgiler, web aramasında bu resmî sayfalardan dönen metinlerle doğrulandı (iki ayrı resmî sayfa + Vikipedi). Mekânın fotoğrafları telifli olduğu için kullanılmadı; tüm görseller çizim ve tipografi (temsilî).",
+  "instagram_metni": "Kocaeli'nin Sanat Mekânlarını Tanıyalım #1 🎭\n\nBu tiyatro perdesini tam 6 saat süren bir Hamlet'le açtı.\n\n@kocaelisehirtiyatrosu 1997'de İzmit Şehir Tiyatroları adıyla kuruldu. İlk oyun 11 Kasım 1997'de SEKA Salonu'nda sahnelenen Hamlet'ti. Bugün ana sahnesi İzmit'teki Süleyman Demirel Kültür Merkezi; oyunlar ilçe sahnelerinde de oynanıyor. 27 yılda 156 oyun ve 1,6 milyondan fazla seyirci.\n\nSen bu sahnede hangi oyunu izledin? 👇\n\n#kocaeli #izmit #tiyatro #kocaelisehirtiyatrolari #sanat #sanatlasinan",
+  "etiket": "@kocaelisehirtiyatrosu",
+  "video_url": "https://raw.githubusercontent.com/tanercakirer4141-byte/sanatlasinan-videolar/main/videolar/20261224_ig_mekan.mp4",
+  "kapak_url": "https://raw.githubusercontent.com/tanercakirer4141-byte/sanatlasinan-videolar/main/videolar/20261224_ig_mekan_kapak.jpg",
+  "ses": "Gemini TTS gemini-3.1-flash-tts-preview, Puck. Metin whisper-small ile kontrol edildi.",
+  "muzik": "HoliznaCC0, Lucid Dreaming (CC0)",
+  "sure_sn": 41.9
 }
