@@ -8,21 +8,21 @@ Belediye ana hesapları (@kocaelibld 358 bin, @kartepebelediyesi 40 bin, @dilova
 |---|---|---|---|---|---|---|
 | 1 | Kocaeli Şehir Tiyatroları (ana sahne: Süleyman Demirel KM) | İzmit | Tiyatro | @kocaelisehirtiyatrosu | 38 bin | tanıtıldı: 20261224 |
 | 2 | Gebze Kültür Merkezi | Gebze | Kültür merkezi | @gebzekulturmerkezi | 36 bin | |
-| 3 | Körfez'de Kültür Sanat (Körfez Bld. Kültür Md.) | Körfez | Kültür merkezi | @korfezdekultursanat | 16 bin | |
-| 4 | Alternaif Tiyatro | İzmit | Tiyatro / sahne | @alternaif_tiyatro | 13 bin | |
-| 5 | Saraka | İzmit | Sahne / sanat mekânı | @sarakasahne | 10 bin | |
-| 6 | Kocaeli Bölge Tiyatrosu | İzmit | Tiyatro / tiyatro okulu | @kocaelibolgetiyatrosu | 7,8 bin | |
-| 7 | SEKA Kâğıt Müzesi | İzmit | Müze / sergi | @sekakagitmuzesi | 421 | |
+| 3 | Mekanda Sanat Var Kocaeli | İzmit | Kafe/mekân sahnesi, etkinlik | @msv.kocaeli | 35 bin | |
+| 4 | Darıca Kültür Sanat (Darıca Bld.) | Darıca | Kültür merkezi | @daricakultursanat | 20 bin | |
+| 5 | Körfez'de Kültür Sanat (Körfez Bld. Kültür Md.) | Körfez | Kültür merkezi | @korfezdekultursanat | 16 bin | |
+| 6 | Alternaif Tiyatro | İzmit | Tiyatro / sahne | @alternaif_tiyatro | 13 bin | |
+| 7 | Saraka | İzmit | Sahne / sanat mekânı | @sarakasahne | 10 bin | |
+| 8 | Kocaeli Bölge Tiyatrosu | İzmit | Tiyatro / tiyatro okulu | @kocaelibolgetiyatrosu | 7,8 bin | |
+| 9 | KOÜ Sahne Sanatları Bölümü | İzmit | Konservatuvar / üniversite | @kousahne | 1,2 bin | |
+| 10 | SEKA Kâğıt Müzesi | İzmit | Müze / sergi | @sekakagitmuzesi | 421 | |
 
 ## Takipçi sayısı henüz okunamayanlar
 Instagram çok sık istekte geçici erişim sınırı koyduğu için aşağıdakiler henüz okunamadı. Okununca sıraya eklenecek.
 
 | Mekân | İlçe | Tür | Instagram (aday) |
 |---|---|---|---|
-| Darıca Kültür Sanat | Darıca | Kültür merkezi | @daricakultursanat |
-| Sahne 41 Tiyatro | İzmit | Tiyatro / drama | @sahne41tiyatro |
-| Mekanda Sanat Var Kocaeli | İzmit | Etkinlik / kafe sahnesi | @msv.kocaeli |
-| KOÜ Sahne Sanatları | İzmit | Konservatuvar / üniversite | @kousahne |
+| Sahne 41 Tiyatro | İzmit | Tiyatro / drama | @sahne41tiyatro (profil sayfası takipçi göstermedi) |
 | Bir Küçük Mutluluk Atölyesi | İzmit | Sanat atölyesi | @bikucukmutlulukatolyesi |
 | Hayal Kahvesi Kocaeli | İzmit | Canlı müzik | hesap doğrulanamadı |
 | Kare Sahne | İzmit (Yenişehir) | Sahne | hesap doğrulanamadı |
