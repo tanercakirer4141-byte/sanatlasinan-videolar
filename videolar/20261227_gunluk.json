@@ -1,20 +1,22 @@
 {
   "tarih": "2026-12-27",
-  "platform": "youtube",
-  "instagram_da": false,
-  "konu": "Andersen'in Kibritçi Kız masalı (1845): masal, ressam J. Th. Lundbye'nin kibritlerini uzatan yalınayak bir kız çizimine yazıldı",
-  "neden_secildi": "Kullanıcının onayladığı haftalık planda 27 Aralık için sabit konu (rakip analizi 7 numara). Kalıp: eserdeki detayla açılış ('Bu kızın ayaklarına bakın: kışın ortasında, yalınayak'); yılın son akşamında geçen masal yılbaşı haftasına denk geliyor. Diğer adaylar analizde: eski portrelerde gülümseme, & işareti (Instagram'a kondu), Abdülmecid Efendi, Bruegel. Not: Analizdeki 'sonu çocuk kitaplarında hep değiştirildi' iddiası doğrulanamadığı için videoya konmadı.",
+  "platform": "youtube+instagram",
+  "instagram_da": true,
+  "konu": "Las Meninas (Velázquez, 1656): arka duvardaki aynada görünen kral IV. Felipe ve kraliçe Mariana, tabloda başka hiçbir yerde yok; izleyicinin durduğu yerde duruyorlar. Ressamın göğsündeki Santiago haçı nişanı 1659'da alındı.",
+  "neden_secildi": "1M+ kuralıyla Andersen videosunun yerine geçti. Andersen konusunda en yüksek kaynaklar 874 bin ve 615 bin izlenmişti; 1M+ değildi. Türkçe en güçlü sanat kaynağı Barış Özcan'ın 'Nedimeler'in 364 yıllık gizemi' videosu (2,3 milyon). Kalıp tam uyuyor: eserdeki şaşırtıcı detayla (ayna) açılış. Diğer adaylar ve izlenmeleri 26 Aralık json'unda. Çıplaklık yok.",
+  "kaynak_link": "https://www.youtube.com/watch?v=tAYKCmpORS0",
+  "kaynak_izlenme": "2,3 milyon (YouTube arama sonucu, 22.12.2026; Barış Özcan, uzun video). Aynı kalıpta kısa video: 'This Painting Isn't As Innocent As It Seems' 3,4 milyon",
   "ilham_kaynaklari": [
-    "Tablonun Sesi, 'Mona Lisa'yı ısmarlayan adam tabloyu hiç göremedi', ~113 bin izlenme (22.12.2026): https://www.youtube.com/shorts/dvriRwfT0mg",
-    "https://andersen.sdu.dk/vaerk/register/info_e.html?vid=79",
-    "https://www.visitdenmark.com/denmark/plan-your-trip/den-lille-pige-med-svovlstikkerne-gdk1112228",
-    "https://en.wikipedia.org/wiki/The_Little_Match_Girl"
+    "Barış Özcan, 'Neden bu tablo bizi içine çekiyor? Nedimeler'in 364 yıllık gizemi', ~2,3 milyon izlenme (22.12.2026): https://www.youtube.com/watch?v=tAYKCmpORS0",
+    "https://smarthistory.org/diego-velazquez-las-meninas",
+    "https://en.wikipedia.org/wiki/Las_Meninas",
+    "https://www.mentalfloss.com/article/68209/14-things-know-about-velazquezs-las-meninas"
   ],
-  "youtube_baslik": "Bu resim masaldan önce vardı | Kibritçi Kız — Andersen (1845)",
-  "aciklama": "Kasım 1845'te Hans Christian Andersen, Danimarka'da Gråsten Şatosu'nda misafirdi. Bir yayıncı ona üç çizim gönderip birini seçmesini ve ona bir masal yazmasını istedi. Andersen, ressam Johan Thomas Lundbye'nin kibritlerini uzatan küçük bir kızı gösteren çizimini seçti ve ortaya Kibritçi Kız çıktı. Masal yılın son akşamında geçer: üşüyen kız bir kibrit yakar ve ışığında önce bir soba, sonra ışıl ışıl bir Noel ağacı görür. Masal Aralık 1845'te Dansk Folkekalender for 1846'da yayımlandı.\n\nKaynaklar: H.C. Andersen Centret, Southern Denmark University (https://andersen.sdu.dk/vaerk/register/info_e.html?vid=79); VisitDenmark (https://www.visitdenmark.com/denmark/plan-your-trip/den-lille-pige-med-svovlstikkerne-gdk1112228); Wikipedia, The Little Match Girl.\nGörseller: J. Th. Lundbye, Kibritçi Kız çizimi (~1845); Bertall, La Petite Fille et les allumettes; Anne Anderson, The Little Match Girl. Hepsi kamu malı, Wikimedia Commons. 'Üç çizim' kartları temsilîdir.\nMüzik: TRG Banks, Christmas Eve (CC0, chosic.com). Efektler: freesound.org CC0.\nSeslendirme: Gemini TTS.\n\n#shorts #andersen #masal",
-  "instagram_metni": "Bu kızın ayaklarına bakın: kışın ortasında, yalınayak. Bu resim, masaldan önce vardı.\n\nKasım 1845'te bir yayıncı Andersen'e üç çizim gönderip birine masal yazmasını istedi. Andersen, ressam Lundbye'nin kibritlerini uzatan küçük kız çizimini seçti. Ortaya Kibritçi Kız çıktı.\n\nSence bu kadar hüzünlü bir masal çocuklara anlatılmalı mı? 👇\n\n#andersen #kibritçikız #masal #edebiyat #illüstrasyon #sanat #sanatlasinan",
-  "video_url": "https://raw.githubusercontent.com/tanercakirer4141-byte/sanatlasinan-videolar/main/videolar/20261227_gunluk_andersen_kibritci_kiz.mp4",
+  "youtube_baslik": "Bu aynadaki iki kişi tablonun hiçbir yerinde yok | Las Meninas",
+  "aciklama": "Diego Velázquez'in 1656 tarihli Las Meninas (Nedimeler) tablosunda, arka duvardaki küçük aynada iki kişi görünüyor: İspanya Kralı IV. Felipe ve Kraliçe Mariana. Tablonun başka hiçbir yerinde yoklar. Yani kral ve kraliçe izleyicinin durduğu yerde duruyor; tablodaki herkes onlara, yani bize bakıyor. Ressam da tabloda, dev tuvalinin başında. Göğsündeki kırmızı Santiago haçı nişanını ise 1659'da, tablo bittikten üç yıl sonra aldı.\n\nKaynaklar: Smarthistory; Wikipedia (Las Meninas); Mental Floss.\nGörsel: Diego Velázquez, Las Meninas (1656), Museo del Prado (kamu malı, Wikimedia Commons).\nMüzik: HoliznaCC0, Dream Pop (CC0, freemusicarchive.org). Efektler: freesound.org CC0.\nSeslendirme: Gemini TTS.\n\n#shorts #velazquez #sanattarihi",
+  "instagram_metni": "Arka duvardaki küçük aynaya bak: içinde iki kişi var ama tablonun başka hiçbir yerinde yoklar. Kimler? 👀\n\nVelázquez, Las Meninas, 1656. Ortada prenses Margarita ve nedimeleri, solda tuvalinin başında ressamın kendisi. Aynadaki iki kişi Kral IV. Felipe ve Kraliçe Mariana. Yani tam bizim durduğumuz yerdeler ve tablodaki herkes onlara, aslında bize bakıyor. Ressamın göğsündeki kırmızı haç nişanını ise tablo bittikten üç yıl sonra aldı.\n\nSence bu tabloda asıl izlenen kim: onlar mı, biz mi? 👇\n\n#lasmeninas #velazquez #prado #sanattarihi #sanat #sanatlasinan",
+  "video_url": "https://raw.githubusercontent.com/tanercakirer4141-byte/sanatlasinan-videolar/main/videolar/20261227_gunluk_las_meninas.mp4",
   "kapak_url": "https://raw.githubusercontent.com/tanercakirer4141-byte/sanatlasinan-videolar/main/videolar/20261227_kapak.jpg",
-  "ses": "Gemini TTS gemini-2.5-flash-preview-tts, Kore (kadın), yumuşak-hüzünlü masal tonu; metin whisper-small ile kontrol edildi (Lundbye 'Lundbü' okunuşuyla yazıldı)",
-  "sure_sn": 44.3
+  "ses": "Gemini TTS gemini-2.5-flash-preview-tts, Kore (kadın). Metin whisper-small ile kontrol edildi; Margarita cümlesi yavaşlatılmış dinlemeyle doğrulandı.",
+  "sure_sn": 45.8
 }
