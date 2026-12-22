@@ -14,5 +14,8 @@
   "video_url": "https://raw.githubusercontent.com/tanercakirer4141-byte/sanatlasinan-videolar/main/videolar/20261223_ig_ampersand.mp4",
   "kapak_url": "https://raw.githubusercontent.com/tanercakirer4141-byte/sanatlasinan-videolar/main/videolar/20261223_ig_kapak.jpg",
   "ses": "Gemini TTS gemini-2.5-flash-preview-tts, Puck (erkek), enerjik-samimi anlatım; metin whisper-small ile kontrol edildi; kapanış cümlesi ayrı üretilip eklendi",
-  "sure_sn": 37.5
+  "sure_sn": 37.5,
+  "instagram_da": true,
+  "kaynak_link": "https://www.youtube.com/shorts/dDMP7-laWbs",
+  "kaynak_izlenme": "1,9 milyon (YouTube, 22.12.2026)"
 }
