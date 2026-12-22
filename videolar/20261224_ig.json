@@ -1,22 +1,21 @@
 {
   "tarih": "2026-12-24",
   "platform": "instagram",
-  "instagram_da": true,
-  "konu": "Mona Lisa'nın 1911'de Louvre'dan çalınması: insanlar boş duvarı görmeye geldi, tablo bu hırsızlıkla dünyanın en ünlü tablosu oldu",
-  "neden_secildi": "Yeni kural: 1M+ izlenmiş kaynaktan uyarlama. YouTube Shorts taramasında (22.12.2026) sanat konulu en çok izlenenler: 'There is a Secret Second Mona Lisa' 46M, 'Why Is The Mona Lisa So Famous? (EXPLAINED)' 29M, 'The Theft That Made Mona Lisa Famous' 18M, 'Beethoven's 9th' 12M, 'Van Gogh's ear' 11M (hassas konu, elendi), 'Beethoven's ears' 5.6M. En güçlü ve güvenli hikâye seçildi; açılış eserdeki/olaydaki şaşırtıcı detayla (boş duvar). 24 Aralık YouTube'da Sessiz Gece olduğu için bu video yalnızca Instagram.",
-  "kaynak_link": "https://www.youtube.com/shorts/-RR1hGZrYow",
-  "kaynak_izlenme": "18 milyon (YouTube arama sonucu, 22.12.2026). Aynı konuda: https://www.youtube.com/shorts/qzmGIjkw60Y 29 milyon",
+  "konu": "La Belle Ferronnière (Leonardo da Vinci'ye atfedilir, y. 1490-1497, Louvre): tablonun adı yüzyıllar sonra yanlış bir varsayımla verildi; 1830'lar civarında alına takılan taşlı ince bant modası bu tablonun adıyla 'ferronnière' diye anıldı.",
+  "neden_secildi": "Kullanıcının seçtiği History by Mae milyonluk konular listesinden (22.12.2026). Fikir uyarlandı; videonun görüntüsü, sesi ve metni kopyalanmadı. Kamu malı görseller ve Türkçe seslendirme kullanıldı. Kullanıcının listesinde 24 Aralık için Norman Rockwell konusu (30 milyon) vardı. Rockwell 1978'de öldüğü için tabloları telif korumasında; kamu malı görsel kuralına uymadığından aynı kanalın 1M+ başka bir konusu seçildi.",
+  "kaynak_link": "https://www.youtube.com/shorts/Ytu_TMgbKKc",
+  "kaynak_izlenme": "3,9 milyon (YouTube arama sonucu, 22.12.2026; History by Mae)",
   "ilham_kaynaklari": [
-    "'The Theft That Made Mona Lisa Famous', ~18 milyon izlenme (22.12.2026): https://www.youtube.com/shorts/-RR1hGZrYow",
-    "'Why Is The Mona Lisa So Famous? (EXPLAINED)', ~29 milyon izlenme (22.12.2026): https://www.youtube.com/shorts/qzmGIjkw60Y",
-    "https://www.smithsonianmag.com/history/the-theft-that-made-the-mona-lisa-a-masterpiece-16406234/",
-    "https://www.history.com/articles/the-heist-that-made-the-mona-lisa-famous",
-    "https://en.wikipedia.org/wiki/Vincenzo_Peruggia"
+    "History by Mae, 'The ferronière!', ~3,9 milyon izlenme (22.12.2026): https://www.youtube.com/shorts/Ytu_TMgbKKc",
+    "https://en.wikipedia.org/wiki/Ferronni%C3%A8re",
+    "https://en.wikipedia.org/wiki/La_Belle_Ferronni%C3%A8re",
+    "https://www.merriam-webster.com/dictionary/ferroniere"
   ],
-  "instagram_metni": "Binlerce kişi boş bir duvara bakmak için sıraya girdi. Neden? 👀\n\n21 Ağustos 1911'de Louvre kapalıyken, müzede bir süre çalışmış İtalyan işçi Vincenzo Peruggia, Mona Lisa'yı duvardan indirip beyaz önlüğünün altına sakladı ve çıkıp gitti. Kayıp ertesi gün fark edildi. Müze yeniden açıldığında insanlar boş duvarı görmeye geldi, gazeteler tablonun fotoğrafını dünyaya yaydı. Mona Lisa iki yıl sonra Floransa'da bulundu ve döndüğünde artık dünyanın en ünlü tablosuydu.\n\nSence onu bu kadar ünlü yapan tablo mu, yoksa hikâyesi mi? 👇\n\nKaynak: Smithsonian Magazine, History.com. Görseller kamu malı (Mona Lisa, Le Petit Parisien 1913, 1914 fotoğrafları); boş duvar sahnesi temsilîdir.\n\n#monalisa #louvre #sanattarihi #leonardodavinci #sanat #sanatlasinan",
-  "video_url": "https://raw.githubusercontent.com/tanercakirer4141-byte/sanatlasinan-videolar/main/videolar/20261224_ig_monalisa.mp4",
+  "instagram_metni": "Alnındaki bu ince bant, adını bu tablodan aldı. Peki tablo adını nereden aldı? 💎\n\nLouvre'daki La Belle Ferronnière, Leonardo da Vinci'ye atfedilen bir portre. Adı 'demircinin karısı' demek. Ama bu isim tabloya yüzyıllar sonra, modelin yanlışlıkla böyle lakaplı bir kadın olduğu sanılarak verildi. Asıl modelin kim olduğu hâlâ tartışmalı. 1830'lar civarında kadınlar alınlarının ortasına taşlı ince bir bant takmaya başladı ve bu takıya tablonun adı verildi: ferronnière.\n\nSence bu tablodaki kadın kim olabilir? 👇\n\n#leonardodavinci #louvre #sanattarihi #moda #sanat #sanatlasinan",
+  "video_url": "https://raw.githubusercontent.com/tanercakirer4141-byte/sanatlasinan-videolar/main/videolar/20261224_ig_ferronniere.mp4",
   "kapak_url": "https://raw.githubusercontent.com/tanercakirer4141-byte/sanatlasinan-videolar/main/videolar/20261224_ig_kapak.jpg",
-  "ses": "Gemini TTS gemini-2.5-flash-preview-tts, Puck (erkek), enerjik-merak uyandıran anlatım; whisper-small ile kontrol edildi (Peruggia 'Peruca', Louvre 'Luvr' okunuşuyla yazıldı)",
-  "muzik": "HoliznaCC0 - Lucid Dreaming (CC0, freemusicarchive.org)",
-  "sure_sn": 42.3
+  "ses": "Gemini TTS gemini-3.1-flash-tts-preview, Aoede. Metin whisper-small ile yazıya döküldü ve kontrol edildi.",
+  "muzik": "HoliznaCC0, Lucid Dreaming (CC0)",
+  "gorseller": "La Belle Ferronnière, Leonardo da Vinci'ye atfedilir (Louvre) · kamu malı (Wikimedia Commons, lisanslar tek tek kontrol edildi)",
+  "sure_sn": 45.0
 }
