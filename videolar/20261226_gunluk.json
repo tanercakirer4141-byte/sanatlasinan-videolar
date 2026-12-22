@@ -1,21 +1,24 @@
 {
   "tarih": "2026-12-26",
-  "platform": "youtube",
+  "platform": "youtube+instagram",
   "instagram_da": true,
-  "konu": "Luke Fildes, 'The Doctor' (1891, Tate): hasta çocuğun başında bekleyen doktor; ressamın küçük oğlu Philip'i 1877'de bir Noel sabahı kaybetmesi ve pencereden sızan şafak ışığı",
-  "neden_secildi": "Kullanıcının onayladığı haftalık planda 26 Aralık (Cumartesi) için sabit konu ve haftanın Instagram'a giden videosu (instagram_da: true). Kalıp: eserdeki detayla açılış ('Bu doktor hiçbir şey yapmıyor'), duygusal insan hikâyesi + tablo; Noel haftasına denk geliyor. Diğer adaylar analizde: Thomas Nast (25 Ara'ya kondu), Andersen (27 Ara'ya kondu), eski portrelerde gülümseme, Bruegel'in Avcılar Karda'sı. Not: Doktor figürünün ve hikâyenin ressamın kaybıyla bağı, oğlu L. V. Fildes'in biyografisine dayanan yaygın bir yorumdur; videoda doğrudan 'bu yüzden yaptı' denmedi.",
+  "konu": "Beethoven 9. Senfoni'nin ilk seslendirilişinde (Viyana, 7 Mayıs 1824) alkışları duyamadı; şarkıcı Caroline Unger onu seyirciye çevirdi. Finaldeki Neşeye Övgü bugün Japonya'da yıl sonu geleneği.",
+  "neden_secildi": "1M+ kuralıyla önceki Luke Fildes videosunun yerine geçti; Fildes için 1M+ kaynak bulunamadı. YouTube Shorts taramasında (22.12.2026) 'Beethoven's 9th' 12M, 'Beethoven's ears' 5.6M izlenmiş. Diğer adaylar: Mona Lisa hırsızlığı 18M (24 Aralık IG'ye kondu), 'Secret Second Mona Lisa' 46M (aynı haftada ikinci Mona Lisa olmasın diye ertelendi), Las Meninas 2.3M (27 Aralık), Van Gogh'un kulağı 11M (hassas konu olduğu için elendi). Japonya'daki 'Daiku' geleneği yılbaşı haftasına uyuyor.",
+  "kaynak_link": "https://www.youtube.com/shorts/Gx6YpAiwWQU",
+  "kaynak_izlenme": "12 milyon (YouTube arama sonucu, 22.12.2026). Aynı konuda 'Beethoven's ears': https://www.youtube.com/shorts/pCr5ZEONXnc 5,6 milyon",
   "ilham_kaynaklari": [
-    "koyubirbilgi, '40 yıldır gülmüyor', ~409 bin izlenme (22.12.2026): https://www.youtube.com/shorts/ZtpziquWt_8",
-    "https://www.tate.org.uk/art/artworks/fildes-the-doctor-n01522/text-summary",
-    "https://en.wikipedia.org/wiki/The_Doctor_(painting)",
-    "https://victorianweb.org/painting/fildes/paintings/1.html",
-    "https://artuk.org/discover/artworks/the-doctor-117688"
+    "'Beethoven's 9th', ~12 milyon izlenme (22.12.2026): https://www.youtube.com/shorts/Gx6YpAiwWQU",
+    "'Beethoven's ears', ~5,6 milyon izlenme (22.12.2026): https://www.youtube.com/shorts/pCr5ZEONXnc",
+    "https://www.history.com/this-day-in-history/may-7/beethoven-ninth-symphony-debuts-vienna",
+    "https://en.wikipedia.org/wiki/Caroline_Unger",
+    "https://www.japantimes.co.jp/culture/2018/05/30/music/pow-camp-esteemed-music-halls-nationwide-beethovens-symphony-no-9-marks-100-years-japan",
+    "https://www.nationalgeographic.com/travel/article/what-will-holiday-sing-alongs-look-like-in-2020-"
   ],
-  "youtube_baslik": "Bu doktor hiçbir şey yapmıyor | The Doctor — Luke Fildes (1891)",
-  "aciklama": "Luke Fildes'in 1891 tarihli 'The Doctor' tablosunda doktor, hasta bir çocuğun başında sadece bekliyor. Fildes'in küçük oğlu Philip, 1877'de bir Noel sabahı hastalıktan öldü; çocuğu tedavi eden doktorun özeni ressamı derinden etkiledi. On dört yıl sonra Fildes bu tabloyu yaptı ve sahneyi gerçek bir evde değil, atölyesinde kurduğu bir köy evi iç mekânında çizdi. Lamba çocuğu ve doktoru aydınlatıyor; pencereden ise şafak sızıyor. Fildes'e göre doğan güneş, çocuğun iyileşmeye başladığı anı gösteriyor. Tablo bugün Londra'daki Tate'te.\n\nKaynaklar: Tate (https://www.tate.org.uk/art/artworks/fildes-the-doctor-n01522/text-summary); Art UK (https://artuk.org/discover/artworks/the-doctor-117688); The Victorian Web (https://victorianweb.org/painting/fildes/paintings/1.html); Wikipedia, The Doctor (painting).\nGörseller: Luke Fildes, The Doctor (1891) ve detayı; Reginald Cleaver, 'Luke Fildes R.A. tablosu The Doctor'ı yaparken' (1891 dergi çizimi). Kamu malı, Wikimedia Commons.\nMüzik: HoliznaCC0, Lucid Dreaming (CC0). Efektler: freesound.org CC0.\nSeslendirme: Gemini TTS.\n\n#shorts #sanattarihi #tablo",
-  "instagram_metni": "Bu doktor hiçbir şey yapmıyor. Sadece bekliyor. Peki ressam bu tabloyu neden yaptı?\n\n1877'de bir Noel sabahı, ressam Luke Fildes'in küçük oğlu Philip hastalıktan öldü. Onu tedavi eden doktorun özeni Fildes'i derinden etkiledi. On dört yıl sonra bu tabloyu yaptı. Pencereye bakın: şafak sökmek üzere. Fildes'e göre doğan güneş, çocuğun iyileşmeye başladığı anı gösteriyor.\n\nSence bir doktorun en büyük ilacı sabır mı? 👇\n\n#lukefildes #thedoctor #sanattarihi #tablo #resim #sanat #sanatlasinan",
-  "video_url": "https://raw.githubusercontent.com/tanercakirer4141-byte/sanatlasinan-videolar/main/videolar/20261226_gunluk_luke_fildes_the_doctor.mp4",
+  "youtube_baslik": "Kendi alkışını duyamadı | Beethoven 9. Senfoni (1824)",
+  "aciklama": "7 Mayıs 1824'te Viyana'da Beethoven'ın 9. Senfonisi ilk kez seslendirildi. Beethoven sahnedeydi ama neredeyse tamamen sağırdı. Alkışlar koptuğunda hâlâ orkestraya dönüktü; genç şarkıcı Caroline Unger onu seyirciye çevirdi ve Beethoven ancak o zaman havaya kalkan şapkaları ve mendilleri gördü. Senfoninin finali olan Neşeye Övgü, bugün Japonya'da her aralıkta binlerce kişinin birlikte söylediği bir yıl sonu geleneği.\n\nKaynaklar: History.com; Wikipedia (Caroline Unger; tanıklıklar dönüşün anı konusunda farklılık gösterir); The Japan Times; National Geographic.\nGörseller: Joseph Karl Stieler, Beethoven portresi (1820); 9. Senfoni'nin ilk seslendirilişini gösteren 19. yy gravürü; Neşeye Övgü notası (kamu malı, Wikimedia Commons). Kalabalık ve şapka/mendil animasyonları temsilîdir.\nMüzik: TRG Banks, Christmas Eve (CC0, chosic.com). Efektler: freesound.org CC0.\nSeslendirme: Gemini TTS.\n\n#shorts #beethoven #klasikmüzik",
+  "instagram_metni": "Bu adam kendi müziğine kopan alkışları duyamadı. Salonda sağır olan tek kişi oydu. 🎼\n\n7 Mayıs 1824, Viyana. 9. Senfoni ilk kez çalınırken Beethoven sahnedeydi. Alkışlar koptuğunda hâlâ orkestraya dönüktü. Genç şarkıcı Caroline Unger onu seyirciye çevirdi ve Beethoven havaya kalkan şapkaları, mendilleri ancak o an gördü. Finaldeki Neşeye Övgü bugün Japonya'da her aralık binlerce kişinin birlikte söylediği bir yıl sonu geleneği.\n\nSen bu melodiyi ilk nerede duymuştun? 👇\n\n#beethoven #klasikmüzik #neşeyeövgü #müzik #sanat #sanatlasinan",
+  "video_url": "https://raw.githubusercontent.com/tanercakirer4141-byte/sanatlasinan-videolar/main/videolar/20261226_gunluk_beethoven_9_senfoni.mp4",
   "kapak_url": "https://raw.githubusercontent.com/tanercakirer4141-byte/sanatlasinan-videolar/main/videolar/20261226_kapak.jpg",
-  "ses": "Gemini TTS gemini-2.5-flash-preview-tts, Charon (erkek), yumuşak-duygulu belgesel tonu; metin whisper-small ile kontrol edildi (Luke Fildes 'Luk Fayldz' okunuşuyla yazıldı)",
-  "sure_sn": 50.3
+  "ses": "Gemini TTS gemini-3.8-flash-tts, Charon (erkek). Günlük flash-2.5 kotası dolduğu için bu modelle üretildi; model ton talimatını da seslendirdiği için baştaki 7 sn kesildi. Metin whisper-small ile kontrol edildi (Viyana yavaşlatılmış dinlemeyle doğrulandı).",
+  "sure_sn": 33.8
 }

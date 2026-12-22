@@ -1,10 +1,11 @@
 {
   "tarih": "2026-12-25",
-  "platform": "youtube",
-  "instagram_da": false,
+  "platform": "youtube+instagram",
+  "instagram_da": true,
   "konu": "Thomas Nast ve bugünkü Noel Baba görüntüsü: Harper's Weekly için yıllarca çizdiği Noel çizimleri ve 1881 tarihli 'Merry Old Santa Claus' portresi",
   "neden_secildi": "Kullanıcının onayladığı haftalık planda 25 Aralık için sabit konu (rakip analizi, 22 Aralık). Kalıp: eserdeki detayla açılış ('göbek, beyaz sakal, kürk, uzun bir pipo… kim çizdi?'). Diğer adaylar analizde: eski portrelerde neden kimse gülmez, & işareti, Abdülmecid Efendi'nin Haremde Beethoven'ı, Bruegel'in Avcılar Karda'sı. Noel günü yayın için en uygun olan Nast seçildi. Kırmızı kıyafeti Nast'ın mı yoksa Coca-Cola'nın mı yerleştirdiği kaynaklarda tartışmalı olduğu için videoya konmadı.",
   "ilham_kaynaklari": [
+    "'Did Coca Cola invent Santa Claus?', ~912 bin izlenme (22.12.2026): https://www.youtube.com/shorts/2TaumzIrhX0",
     "Tablonun Sesi, 'Başparmak aşağı işareti bu tablodan geliyor', ~243 bin izlenme (22.12.2026): https://www.youtube.com/shorts/_gGS4NJ-hrI",
     "https://library.osu.edu/site/thomasnast/merry-old-santa-claus/",
     "https://www.smithsonianmag.com/history/civil-war-cartoonist-created-modern-image-santa-claus-180971074/",
@@ -17,5 +18,7 @@
   "video_url": "https://raw.githubusercontent.com/tanercakirer4141-byte/sanatlasinan-videolar/main/videolar/20261225_gunluk_thomas_nast_noel_baba.mp4",
   "kapak_url": "https://raw.githubusercontent.com/tanercakirer4141-byte/sanatlasinan-videolar/main/videolar/20261225_kapak.jpg",
   "ses": "Gemini TTS gemini-2.5-flash-preview-tts, Charon (erkek), sıcak-meraklı belgesel tonu; metin whisper-small ile kontrol edildi (Nast 'Nest', Harper's Weekly 'Harpırs Vikli' okunuşuyla yazıldı)",
-  "sure_sn": 44.2
+  "sure_sn": 44.2,
+  "kaynak_link": "https://www.youtube.com/shorts/2TaumzIrhX0",
+  "kaynak_izlenme": "912 bin (YouTube arama sonucu, 22.12.2026). Noel Baba/Nast konusunda 1M+ kısa video bulunamadı. 500 bin alt sınırı kullanıldı; konu Noel gününe uyduğu için tutuldu."
 }
